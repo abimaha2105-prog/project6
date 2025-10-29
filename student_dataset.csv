@@ -1,0 +1,16 @@
+Student_ID,Gender,Study_Hours,Parental_Education,Attendance (%),Scores
+S001,Female,2,High School,60,55
+S002,Male,3,Bachelor's,70,65
+S003,Female,1,High School,50,40
+S004,Female,4,Master's,85,78
+S005,Male,3,Bachelor's,80,72
+S006,Female,2,High School,65,60
+S007,Male,5,Master's,90,88
+S008,Female,4,Bachelor's,75,70
+S009,Male,1,High School,55,45
+S010,Male,6,PhD,95,92
+S011,Female,3,Bachelor's,68,66
+S012,Female,5,Master's,88,85
+S013,Male,2,High School,62,58
+S014,Male,4,Bachelor's,78,75
+S015,Male,3,Master's,80,74
